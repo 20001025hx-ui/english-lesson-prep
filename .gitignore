@@ -1,0 +1,9 @@
+*.pdf
+*.png
+*.jpg
+*.txt
+*.py
+__pycache__/
+*.zip
+*.pptx
+*.docx
